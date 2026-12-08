@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-31",
+  "time_kst": "08:30",
+  "topic": "미수금",
+  "text": "베트남 거래에서 제일 비싸게 배우는 과목이 【미수금】이다 — 물건은 나갔는데 돈이 안 돈다. 근데 여긴 한국식 해법이 안 통하는 판이야.\n\n✔️ 추심 대행이 없다 — 베트남은 【채권추심 서비스업 자체가 금지 업종】이다(2021년~). '업체 끼고 받아내지'가 여기선 불법 루트야\n✔️ 법의 디폴트도 약하다 — 상법 306조 연체이자는 계약에 숫자가 없으면 시중은행 【연체금리 평균】 기준으로 가고, 위약벌 상한은 위반 부분 가치의 【8%】다\n✔️ 그래서 답은 계약서다 — 지연이자·위약벌·분쟁 관할을 숫자로 박고, 신규 거래는 【선금 비중】과 거래 한도로 깐다\n\n기회는 구조다 — 결제 조건을 설계한 쪽이 가격 협상에서도 세다.\n리스크는 정이다 — '다음 오더에 얹어줄게'를 문서 없이 받아주면 장부만 는다.\n\n너네 베트남 계약서, 지연이자 몇 %로 박혀 있어?",
+  "sources": "📍출처·소재 (수집 2026-12-08)\nhttps://www.allianz-trade.com/en_global/economic-research/collection-complexity/vietnam.html — 베트남 추심 난이도·연체이자 실무 (민간 신용보험사)\nhttps://conventuslaw.com/report/late-payment-interest-in-vietnam-the-matrix-and-some-implications-to-manage-the-caps/ — 상법 306조 연체이자 산정 기준\nhttps://landager.com/en/property-compliance/vietnam/national/commercial-late-fees — 상법 301조 위약벌 8% 상한\n⚠️ 추심업 금지는 2020 투자법 6조 — 정책 변동 가능·공식 확인",
+  "card": {
+    "kicker": "한-베 실무",
+    "headline": "베트남엔\n*추심업체가 없다*",
+    "body": "추심업은 금지 업종, 법정 디폴트는 약하다 — 미수금은 계약서가 막는다.",
+    "tag": "#미수금",
+    "photoQuery": "invoice payment overdue contract business vietnam"
+  }
+}
