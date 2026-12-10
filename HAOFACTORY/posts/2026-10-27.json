@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-27",
+  "time_kst": "08:30",
+  "topic": "프로젝션맵핑",
+  "text": "연말 광장, 건물 외벽에서 영상이 살아 움직인다 — LED를 붙인 게 아니다. 【프로젝션 맵핑】, 빔을 쏴서 건물 자체를 스크린으로 쓰는 연출이다. 철골 없이 공간을 바꾸는 수야.\n\n✔️ 본체는 프로젝터 【밝기】다 — 가로등 있는 도심은 벽 1㎡당 100루멘대를 잡는 게 업계 셈법이고, 관공서 파사드급 쇼엔 1만~1만5천 루멘 장비가 선다. 대형 쇼는 수만 루멘 레이저 프로젝터 영역이다\n✔️ 벽이 곧 스크린이다 — 밝은 벽은 살고, 짙은 벽돌·유리는 빛을 먹는다. 영상은 건물 윤곽대로 【마스킹】해 창문·도로로 새는 빛부터 막는 게 설계다\n✔️ 해가 지배한다 — 낮엔 못 트는 연출이라 【밤이 긴 겨울】이 성수기다. 상영 시간표가 곧 운영 계획이다\n✔️ 허가는 두 겹이다 — 건물주 동의에, 프로젝터 하우징·전원·운영 인력까지 견적의 한 줄이다\n\n세우는 조형만 조형이 아니다 — 빛으로 입히는 조형은 철거가 스위치 하나다.",
+  "sources": "📍출처·소재 (수집 2026-12-10)\nhttps://www.heavym.net/outdoor-projection-mapping-projector-how-to-choose-the-right-one-for-buildings-and-large-events/ — 야외 맵핑 밝기 셈법(㎡당 루멘·파사드급 1만~1.5만) (전문 소프트웨어사)\nhttps://christiedigital.com/spotlight/projection-mapping-201 — 대형 쇼용 레이저 프로젝터 밝기 범위 (프로젝터 제조사)\nhttps://www.benq.com/en-us/knowledge-center/knowledge/new-to-projectors-for-house-mapping-5-tips-before-you-start.html — 벽 색·주변광이 밝기 요구에 미치는 영향 (제조사 가이드)\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "공간 연출",
+    "headline": "건물이 통째로\n*스크린*이 된다",
+    "body": "프로젝션 맵핑 — 밤이 길어질수록 판이 커지는 빛의 조형.",
+    "tag": "#프로젝션맵핑",
+    "photoQuery": "projection mapping building facade night light show"
+  }
+}
