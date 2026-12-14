@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-06",
+  "time_kst": "08:30",
+  "topic": "터키아포",
+  "text": "'터키 서류도 아포스티유 되나요?' — 됩니다. 터키는 1985년부터 협약국이라 대사관 인증 없이 끝나요. 다만 터키는 【서류 성격 따라 창구가 갈리는】 나라입니다.\n\n✔️ 행정 서류는 【주지사청(발릴리크)·군청(카이마캄륵)】이 찍습니다 — 호적·학위 같은 일반 증명이 이 경로예요\n✔️ 판결문 같은 사법 서류는 【법원 사법위원회】 몫입니다 — 중죄법원이 있는 법원 청사의 위원회가 찍는 구조예요\n✔️ 일부 서류는 【전자정부(e-Devlet)】로 전자 아포 발급까지 됩니다 — 터키는 e-아포 도입이 빠른 나라예요\n✔️ 반대로 한국 서류를 터키에 낼 땐 — 번역·공증 뒤 한국 외교부 아포 【한 번】이면 됩니다\n\n국제결혼·무역·이주 서류로 꾸준히 오가는 나라죠 — 제출처가 요구한 문구부터 보내주세요, 경로를 갈라드릴게요.",
+  "sources": "📍출처·소재 (수집 2026-12-14)\nhttps://www.mondaq.com/turkey/general-immigration/1117252/procurement-apostille-and-legalization-of-documents — 터키 아포스티유 관할: 행정 서류 발릴리크/카이마캄륵\nhttps://istanbullawyerfirm.com/blog/court-apostille-in-turkey — 사법 서류는 중죄법원 소재 법원 사법위원회 관할\nhttps://assets.hcch.net/docs/28c77cb1-4fd3-4c4d-97a9-939bd8684ad3.pdf — HCCH 터키 자료(협약 가입·지정기관)\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "아포스티유",
+    "headline": "터키 아포는\n*행정과 사법*이 갈립니다",
+    "body": "행정 서류는 주지사청·군청, 판결문은 법원 사법위원회 — 전자 아포 경로도 있어요",
+    "tag": "#터키아포",
+    "photoQuery": "istanbul turkey documents stamp"
+  }
+}

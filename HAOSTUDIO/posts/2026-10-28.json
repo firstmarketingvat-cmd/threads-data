@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-28",
+  "time_kst": "08:30",
+  "topic": "유리잔촬영",
+  "text": "투명한 유리잔, 조명을 아무리 쏴도 '유리'가 안 삽니다 — 유리는 비추는 피사체가 아니라 【윤곽을 그려주는】 피사체거든요. 교과서 공식이 둘 있습니다.\n\n✔️ 어두운 배경이면 【다크필드】입니다 — 배경 뒤 양옆에서 빛을 세워, 잔 가장자리에 【흰 윤곽선】만 살려요. 술·향수처럼 무게 잡는 컷의 공식입니다\n✔️ 밝은 배경이면 【브라이트필드】입니다 — 배경 자체를 발광면으로 만들고, 잔 양옆에 【검은 판】을 세워 어두운 윤곽선을 그려요. 깨끗한 음료 컷이 이쪽입니다\n✔️ 공통 원칙은 '잔을 직접 쏘지 않는다'예요 — 정면 조명은 유리 위에 조명 자국만 남깁니다\n✔️ 지문·먼지는 그 윤곽선 위에 그대로 살아요 — 장갑과 블로어가 보정비를 아낍니다\n\n유리잔 컷의 조명은 잔이 아니라 【배경에】 칩니다 — 투명함은 빛이 아니라 경계가 만들거든요.",
+  "sources": "📍출처·소재 (수집 2026-12-14)\nhttps://www.uniquephoto.com/community/qa/what-is-dark-field-lighting-and-how-do-you-use-it-for-photographing-glass — 다크필드 원리(측면 사광·중앙 차광)\nhttps://petapixel.com/2017/07/01/photograph-glassware-pure-white-background/ — 브라이트필드: 흰 배경 발광 + 검은 카드로 윤곽선\nhttps://shotkit.com/glass-photography/ — 유리 촬영 기법 개관(배경·무드 비교)\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "촬영 상식",
+    "headline": "유리잔 윤곽은\n*배경이 그린다*",
+    "body": "다크필드는 흰 선, 브라이트필드는 검은 선 — 조명은 잔이 아니라 배경에",
+    "tag": "#유리잔촬영",
+    "photoQuery": "glassware dark field lighting studio photography"
+  }
+}
