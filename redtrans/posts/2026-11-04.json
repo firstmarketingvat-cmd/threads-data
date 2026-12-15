@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-04",
+  "time_kst": "06:30",
+  "topic": "탄소거래소",
+  "text": "베트남 공장 굴리는 한국 회사들, 탄소에도 【가격표】가 붙었다 — 6월 29일 하노이증권거래소(HNX)에 탄소 거래소가 열렸어. 1월에 깔린 【시행령 29호】가 근거다.\n\n✔️ 첫 타자는 【110개 사업장】이다 — 화력발전 34·철강 25·시멘트 51곳에 배출 쿼터가 먼저 떨어졌다\n✔️ 개장과 함께 【5억 1,100만 톤】 규모 쿼터가 올라왔다 — 거래는 증권사 계좌를 통해 돈다\n✔️ 시범 운영은 【2028년 말까지】고, 이 기간 거래 수수료는 안 받는다\n✔️ 7월 15일부터는 산림 탄소크레딧으로 배출을 상쇄하는 길도 열렸다\n\n기회는 선점이다 — 지금 명단에 없어도 확대가 수순이라, 배출량 집계 체계를 미리 깐 쪽이 싸게 간다.\n리스크는 원가다 — EU 수출 물량이면 탄소국경세와 맞물려 이 숫자가 그대로 단가가 된다.\n\n너네 공장, 연간 배출량 톤 단위로 집계는 하고 있어?",
+  "sources": "📍출처·소재 (수집 2026-12-15)\nhttps://vcci.com.vn/en/news/hon-511-trieu-tan-co2e-se-len-san-carbon-vao-cuoi-thang-6 — VCCI: 6월 말 개장·5.11억 톤 쿼터 상장\nhttps://mae.gov.vn/bien-doi-khi-hau/thi-truong-carbon-viet-nam-110-doanh-nghiep-san-sang-thu-lua-21376.htm — 베트남 농업환경부: 110개 사업장(화력34·철강25·시멘트51)·시행령 29/2026 (현지 공식)\nhttps://tienphong.vn/san-giao-dich-carbon-viet-nam-hoat-dong-the-nao-post1867818.tpo — 현지 언론(띠엔퐁): HNX 운영 방식·증권사 경유·시범기 수수료 무료 (현지)\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "베트남 규제",
+    "headline": "베트남 탄소,\n*거래소에 올라갔다*",
+    "body": "HNX 탄소 거래소 개장 — 화력·철강·시멘트 110곳 쿼터부터, 시범운영 2028년까지",
+    "tag": "#탄소거래소",
+    "photoQuery": "factory smokestack emissions vietnam industry"
+  }
+}
