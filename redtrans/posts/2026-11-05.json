@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-05",
+  "time_kst": "06:30",
+  "topic": "회계기준",
+  "text": "베트남 법인 장부는 VAS로 쓰고, 한국 본사 연결 땐 IFRS로 다시 뒤집는 회사들 — 그 이중 수고의 판이 움직이기 시작했다. 베트남 회계 룰북이 【국제기준】 쪽으로 돌아섰어.\n\n✔️ 재무부가 베트남판 IFRS인 【VFRS 42개 기준】 제정에 공식 착수했다 — 현행 VAS 체계를 갈아끼우는 작업이다\n✔️ 첫 단추는 꽂혔다 — 【통뜨 118호】가 내년 1월 1일 발효돼, 국제금융센터(VIFC) 멤버 기업부터 IFRS 【선택 적용】이 열린다\n✔️ 세금은 그대로다 — 어떤 기준으로 장부를 쓰든 납세는 세법대로 간다\n\n기회는 선행학습이다 — 본사 기준과 현지 장부의 간극이 줄면 결산 원가가 준다.\n리스크는 과속이다 — 일반 기업 의무화는 아직이라, 로드맵 확정 전에 시스템부터 갈면 이중 투자다.\n\n너네 법인 결산, VAS→IFRS 변환에 며칠 쓰고 있어?",
+  "sources": "📍출처·소재 (수집 2026-12-16)\nhttps://www.crowe.com/vn/vi-vn/news/ministry-of-finance-officially-launches-development-of-42-vfrs — 재무부, VFRS 42개 기준 개발 공식 착수 (회계법인)\nhttps://www.forvismazars.com/vn/vi/an-pham-su-kien/cap-nhat-ve-viet-nam/goc-nhin-chuyen-mon/thong-tu-118-2026-lua-chon-ap-dung-ifrs-tu-2027 — 통뜨 118/2026: VIFC 멤버 IFRS 선택 적용·2027-01-01 발효 (회계법인)\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "베트남 회계 업데이트",
+    "headline": "베트남 장부가\n*국제기준*으로 간다",
+    "body": "VFRS 42개 착수·IFRS 선택 적용 개시",
+    "tag": "#회계기준",
+    "photoQuery": "accountant financial report laptop office vietnam"
+  }
+}
