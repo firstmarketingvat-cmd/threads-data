@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-07",
+  "time_kst": "08:30",
+  "topic": "초과근무",
+  "text": "베트남 공장서 납기 몰리면 '야근 돌리면 되지' — 그 셈법이 여기선 법에 걸린다. 베트남 노동법은 초과근무를 【시간 상한】으로 자르거든.\n\n✔️ 상한은 3중이다 — 하루 정규근무의 50% 이내, 【월 40시간】, 연 200시간. 섬유·신발·전자 같은 지정 업종만 【연 300시간】까지 열린다\n✔️ 돈도 법정 배율이다 — 평일 연장 【150%】, 주휴일 200%, 공휴일·유급휴일 【300%】. 야간엔 할증이 더 붙는다\n✔️ 전제는 【근로자 동의】다 — 동의 없이 시키면 그 자체로 벌금 코스고, 올해도 강제 야근 과태료 보도가 이어졌다\n\n기회는 설계다 — 성수기 생산계획을 상한 역산으로 짜면 벌금 없이 캐파가 나온다.\n리스크는 관성이다 — 한국식 '다 같이 야근'이 장부에 그대로 증거로 남는다.\n\n너네 라인 연장근로, 연 몇 시간까지 쌓였어?",
+  "sources": "📍출처·소재 (수집 2026-12-21)\nhttps://www.vietnam-briefing.com/news/overtime-regulations-compensation-vietnam.html/ — 월 40h·연 200/300h 상한, 150/200/300% 배율\nhttps://www.aseanbriefing.com/news/working-hours-and-overtime-regulations-in-vietnam-what-foreign-employers-must-know/ — 근로자 동의 요건·업종별 300h\nhttps://news.tuoitre.vn/companies-face-fines-of-up-to-2850-for-forcing-overtime-in-vietnam-103260729165039494.htm — 강제 초과근무 벌금 보도 2026 (현지 매체)\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "베트남 노무 룰북",
+    "headline": "베트남 야근은\n*연 200시간*이 벽이다",
+    "body": "월 40h·동의 필수 — 배율은 150/200/300%",
+    "tag": "#초과근무",
+    "photoQuery": "vietnam factory workers night shift production line"
+  }
+}

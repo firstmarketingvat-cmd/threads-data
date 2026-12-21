@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-01",
+  "time_kst": "10:30",
+  "topic": "잉크순서",
+  "text": "4도 인쇄기에서 CMYK가 무슨 순서로 찍히는지 생각해본 적 있어? — 국룰처럼 도는 게 【먹부터】, K→C→M→Y다. 근데 이 순서, 멋이 아니라 물리야.\n\n✔️ 핵심은 【택(tack)】이다 — 마르지 않은 잉크 위에 다음 색을 얹는 '웨트 온 웨트' 인쇄라, 점착력 센 잉크부터 깔아야 앞 색이 뒤 롤러에 뜯기지 않는다\n✔️ 노랑이 마지막인 데도 이유가 있다 — 투명한 색이 맨 위에서 아래 색을 자연스럽게 덮으며 마감한다\n✔️ 국제 표준(ISO 12647-2)도 유채색은 C→M→Y 순서를 못 박고, 먹은 앞뒤 선택으로 둔다 — 기계·잉크 따라 설계가 갈린다는 뜻이다\n✔️ 순서가 틀어지면 겹침(트래핑)이 어긋나 같은 데이터도 색이 탁해진다\n\n모니터엔 없는 변수가 기계엔 있다 — 26년째 재쇄 땐 '지난번과 같은 순서로'부터 챙기는 이유야.",
+  "sources": "📍출처·소재 (수집 2026-12-21)\nhttps://www.printing.org/publication/t140141 — CMYK vs KCMY 색순서 비교 연구, KCMY가 통상 관행\nhttps://techkon.datacolor.com/knowledge-base/ink-trapping/ — 웨트온웨트 트래핑·잉크 택 순서 원리\nhttps://www.dod.uni-wuppertal.de/fileadmin/_migrated/content_uploads/Ink_Trapping_in_Offset_Printing.pdf — ISO 12647-2 유채색 CMY 순서·먹 앞뒤 선택\n⚠️ 기계·잉크 사양 따라 상이·인쇄소 확인",
+  "card": {
+    "kicker": "인쇄 실무",
+    "headline": "CMYK는 사실\n*KCMY*로 찍힌다",
+    "body": "잉크 택이 정하는 순서 — 틀어지면 색이 탁해진다",
+    "tag": "#잉크순서",
+    "photoQuery": "offset printing press cmyk ink rollers close up"
+  }
+}
