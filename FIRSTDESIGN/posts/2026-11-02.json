@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-02",
+  "time_kst": "08:30",
+  "topic": "CCTV",
+  "text": "대구·경북 사장님들, 매장 CCTV 달아놓고 【안내판】은 깜빡하지 않았나 — 개인정보보호법은 '찍는 것'보다 '알리는 것'부터 본다. CCTV 관련 신고의 절반 이상이 안내판 미설치일 정도다.\n\n✔️ 안내판엔 들어갈 게 정해져 있다 — 【설치 목적·장소, 촬영 범위·시간, 관리책임자 연락처】다. 하나라도 빠지면 안내판이 아니다\n✔️ '촬영 중' 스티커나 카메라 그림만으론 【인정 안 된다】 — 개인정보위 판단 사례가 있다\n✔️ 법정 상한은 【1천만원 이하】 과태료다 — 미설치로 건당 100만원씩 처분받은 사업자들도 있다\n✔️ 카메라가 여러 대면 출입구에 '매장 전체 촬영 중' 통합 안내판 하나로도 된다 — 문 옆 잘 보이는 자리면 끝이다\n\n인쇄물 한 장이면 끝나는 리스크다 — 가게 안내물 만들 때 CCTV 문구까지 같이 챙기자.",
+  "sources": "📍출처·소재 (수집 2026-12-22)\nhttps://www.easylaw.go.kr/CSA/template/hwp/csm/1888/2-1-1-5/parsed/content.view.html — 생활법령: 개인정보보호법 25조4항 안내판 기재사항·통합 안내판 (공식)\nhttps://www.privacy.go.kr/front/case/view.do?nttId=47&nttNo=1 — 개인정보위: '촬영 중' 표식만으론 안내판 불인정 (공식)\nhttps://m.boannews.com/html/detail.html?idx=96512 — 안내판 미설치 7개 사업자 각 100만원 과태료 처분 보도\nhttps://thecheck.co.kr/store-cctv-notice-privacy-checklist/ — 안내판 미설치가 CCTV 신고의 54% (민간 정리)\n⚠️ 과태료·처분 기준 변동 가능 — 개인정보위 최신 기준 확인",
+  "card": {
+    "kicker": "가게 운영 체크",
+    "headline": "매장 CCTV,\n*안내판 없으면* 과태료다",
+    "body": "목적·범위·연락처 — 스티커로는 안 된다",
+    "tag": "#CCTV",
+    "photoQuery": "small shop ceiling security camera interior"
+  }
+}
