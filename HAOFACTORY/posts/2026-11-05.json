@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-05",
+  "time_kst": "08:30",
+  "topic": "재귀반사",
+  "text": "낮엔 평범한 벽, 밤에 폰 플래시를 켜고 찍으면 문양이 번쩍 떠오른다 — 【재귀반사】 조형이다. 도로표지판·안전조끼의 그 기술을 포토존에 입힌 거야.\n\n✔️ 원리는 '빛을 온 길로 돌려보내기'다 — 유리비즈나 마이크로프리즘 시트가 빛을 【광원 방향으로】 반사한다. 플래시와 렌즈가 붙어 있는 폰 카메라에서만 제대로 터지는 효과다\n✔️ 그래서 맨눈엔 안 보인다 — 옆 사람 눈엔 평범한데 【찍은 사람 사진에만】 빛나는 그림이 남는다. '직접 찍어야 완성되는' 참여형 포토존이 된다\n✔️ 시공은 시트 재단·랩핑이 기본이다 — 곡면 조형엔 분할 설계가 먼저다\n✔️ 수명 관리는 표면이다 — 흠집·분진이 쌓이면 반사율부터 죽는다\n\n조명 공사 없이 밤 포토존을 만드는 방법도 있다 — 빛은 심는 게 아니라 되돌려줘도 된다.",
+  "sources": "📍출처·소재 (수집 2026-12-25)\nhttps://en.wikipedia.org/wiki/Retroreflector — 재귀반사 원리: 유리비즈·코너큐브(프리즘)가 입사광을 광원 방향으로 반사\nhttps://www.3m.com/3M/en_US/road-safety-us/resources/road-transportation-safety-center-blog/full-story/~/road-signs-retroreflectivity/ — 도로표지 재귀반사 시트 상식(3M)\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "조형물 노트",
+    "headline": "플래시를 켜야\n*완성되는* 조형물",
+    "body": "재귀반사 시트 — 찍은 사람 사진에만 빛나는 밤 포토존",
+    "tag": "#재귀반사",
+    "photoQuery": "retroreflective surface night flash photography glow"
+  }
+}
