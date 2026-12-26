@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-15",
+  "time_kst": "10:30",
+  "topic": "네덜란드아포",
+  "text": "'네덜란드 서류도 아포스티유 되나요?' — 됩니다. 아포스티유 협약의 그 '헤이그'가 바로 네덜란드 도시예요. 특이한 건 【전국 어느 법원에서나】 찍힌다는 점입니다.\n\n✔️ 공문서 아포는 【지방법원(rechtbank)】이 찍습니다 — 정부 공식 안내 기준, 아무 지방법원에 신청해도 전 협약국에서 유효해요\n✔️ 재직증명·진술서 같은 【사문서】는 공증이 먼저입니다 — 네덜란드 공증인 서명을 받은 뒤 그 서명에 아포를 받아요\n✔️ 전자 아포스티유는 【아직 없습니다】 — 종이 아포만 발급되고, 신청 절차·수수료는 법원마다 달라요\n✔️ 법원 판결문은 【판결한 그 법원】에 신청합니다\n✔️ 반대로 한국 서류를 네덜란드에 낼 땐 — 번역·공증 뒤 한국 외교부 아포 【한 번】이면 됩니다\n\n주재원·유학·법인 서류가 꾸준히 오가는 나라죠 — 제출처가 요구한 문구부터 보내주세요, 경로를 갈라드릴게요.",
+  "sources": "📍출처·소재 (수집 2026-12-26)\nhttps://government.nl/topics/identification-documents/certificates-and-official-documents/legalising-a-dutch-document-with-an-apostille — 네덜란드 정부: 아무 지방법원에서나 아포 발급, 전자 아포 미발급\nhttps://www.rechtspraak.nl/Onderwerpen/Apostille-legalisatie — 네덜란드 법원: 법원별 절차·수수료, 판결문은 해당 법원\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "국가별 아포스티유",
+    "headline": "네덜란드 아포는\n*아무 법원이나* 찍습니다",
+    "body": "공문서는 지방법원, 사문서는 공증 먼저 — 전자 아포는 아직 없음",
+    "tag": "#네덜란드아포",
+    "photoQuery": "amsterdam canal houses netherlands"
+  }
+}
