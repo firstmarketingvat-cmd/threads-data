@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-09",
+  "time_kst": "08:30",
+  "topic": "안경촬영",
+  "text": "안경 촬영이 어려운 건 렌즈가 【거울 두 장】이라서입니다 — 조명이고 천장이고 카메라고, 현장이 통째로 렌즈에 비치거든요. 안경 컷은 반사를 지우는 게 아니라 【고르는】 작업입니다.\n\n✔️ 핵심은 【그라데이션 반사】예요 — 디퓨전 천에 빛으로 농담을 만들고, 그 면이 렌즈에 비치도록 각도를 잡습니다. 밋밋하던 렌즈에 매끈한 입체감이 생겨요\n✔️ 정면광은 독입니다 — 빛은 옆·위에서 긋고, 렌즈 반사는 테의 【윤곽】을 그리는 용도로만 남깁니다\n✔️ 번들거림이 과하면 편광필터로 걸러내되, 전부 거르면 유리가 플라스틱처럼 죽어요 — 형태를 말해주는 반사는 【남기는】 게 기술입니다\n✔️ 금속 테는 주얼리처럼, 뿔테는 가죽처럼 — 테 소재 따라 빛 설계가 달라집니다\n\n쓰고 싶어지는 안경 컷은 우연이 아닙니다 — 반사도 결국, 설계하는 빛이에요.",
+  "sources": "📍출처·소재 (수집 2026-12-29)\nhttps://petapixel.com/2025/09/05/how-to-photograph-challenging-products-like-eyewear-and-jewelry — PetaPixel: 아이웨어 촬영의 그라데이션 하이라이트·디퓨전 설계\nhttps://petapixel.com/how-to-create-gradients-of-light-product-photography/ — 스크림+역제곱 법칙으로 그라데이션 반사 만드는 법\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "제품 촬영",
+    "headline": "안경 컷의 반사는\n지우는 게 아니라 *고르는* 겁니다",
+    "body": "렌즈는 거울 두 장 — 그라데이션 반사가 입체감을 만든다",
+    "tag": "#안경촬영",
+    "photoQuery": "eyeglasses product photography studio gradient reflection"
+  }
+}
