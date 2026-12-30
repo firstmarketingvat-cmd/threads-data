@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-10",
+  "time_kst": "08:30",
+  "topic": "매장촬영",
+  "text": "매장·쇼룸 사진이 어딘가 불안해 보인다면 — 범인은 조명이 아니라 【수직선】입니다. 공간 컷은 벽·기둥·문틀의 세로선이 화면에서 똑바로 서야 안정감이 생기거든요.\n\n✔️ 카메라를 살짝만 위로 들어도 수직선이 【안쪽으로 기울어집니다】 — 넓게 담으려고 광각으로 올려 찍는 순간, 벽이 뒤로 넘어가 보여요\n✔️ 기본기는 【카메라 수평】입니다 — 렌즈를 바닥과 평행하게 두고, 구도는 높이와 거리로 잡습니다. 전문 현장에서 시프트 렌즈를 쓰는 이유도 수평을 깨지 않고 위를 담기 위해서예요\n✔️ 보정으로도 세울 수 있지만 가장자리가 잘려 나갑니다 — 촬영 때 여유 있게 담는 게 순서예요\n✔️ 빛은 혼합광부터 정리합니다 — 창빛과 매장 전구가 섞이면 벽 색부터 틀어져요\n\n믿음 가는 매장 컷은 우연이 아닙니다 — 공간도 결국, 세워서 찍는 겁니다.",
+  "sources": "📍출처·소재 (수집 2026-12-30)\nhttps://amateurphotographer.com/technique/camera_skills/beat-converging-verticals-and-leaning-in-lines — 카메라를 올리면 수직선 수렴·수평 유지가 기본\nhttps://fstoppers.com/gear/why-your-building-photos-look-wrong-and-how-shift-fixes-them-718390 — 시프트 렌즈: 카메라 수평 유지한 채 렌즈만 올려 프레이밍\nhttps://focus.picfair.com/articles/correcting-the-perspective-in-architecture-photography — 후보정 수직 교정 시 화면 잘림\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "촬영의 기본기",
+    "headline": "매장 사진이 불안하면\n*수직선*부터 보세요",
+    "body": "카메라는 수평, 구도는 높이로 — 공간 컷의 8할은 세로선",
+    "tag": "#매장촬영",
+    "photoQuery": "interior photography showroom camera tripod straight lines"
+  }
+}

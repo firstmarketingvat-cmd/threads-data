@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-19",
+  "time_kst": "08:30",
+  "topic": "스위스아포",
+  "text": "'스위스 서류도 아포스티유 되나요?' — 됩니다. 스위스는 아포스티유 협약의 오랜 협약국이에요. 특이한 건 【주(칸톤)마다 창구가 따로】라는 점입니다.\n\n✔️ 주에서 발행된 서류는 【그 주의 관청】이 찍습니다 — 취리히는 주 사무처가 담당하고 아포 1건에 30프랑 선, 슈비츠주는 25프랑. 주마다 수수료도 달라요\n✔️ 연방기관 서류는 【베른의 연방사무처】 몫입니다 — 주 서류와 창구가 갈립니다\n✔️ 주의할 점 — 해외의 스위스 대사관·영사관은 아포스티유를 【발급하지 못합니다】. 서류가 발급된 스위스 안에서 해결해야 해요\n✔️ 반대로 한국 서류를 스위스에 낼 땐 — 번역·공증 뒤 한국 외교부 아포 【한 번】이면 됩니다\n\n제약·금융·유학 서류가 꾸준히 오가는 나라죠 — 어느 주에서 발급된 서류인지부터 보내주세요, 창구를 갈라드릴게요.",
+  "sources": "📍출처·소재 (수집 2026-12-30)\nhttps://www.zh.ch/en/politik-staat/beglaubigungen.html — 취리히주 아포스티유 발급·수수료 30프랑(신분등록 서류 23프랑)\nhttps://www.sz.ch/behoerden/verwaltung/staatskanzlei/international-legalisations.html/8756-8758-8802-9944-11948 — 슈비츠주 사무처 아포·수수료 25프랑\nhttps://www.bk.admin.ch/bk/en/home/service/legalisations.html — 연방사무처(베른)가 연방 서류 인증 담당\nhttps://www.eda.admin.ch/countries/japan/en/home/services/legalisations/legalisation-official.html — 재외 스위스 공관은 아포스티유 발급 불가\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "번역·공증·인증",
+    "headline": "스위스 아포는\n*주(칸톤)*가 찍습니다",
+    "body": "주 서류는 주 사무처, 연방 서류는 베른 — 대사관에선 못 받아요",
+    "tag": "#스위스아포",
+    "photoQuery": "switzerland official document stamp bern"
+  }
+}
