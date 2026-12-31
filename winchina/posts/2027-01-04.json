@@ -1,0 +1,14 @@
+{
+  "date": "2027-01-04",
+  "time_kst": "06:30",
+  "topic": "결제한도",
+  "text": "중국 가서 알리페이·위챗 연동해놓고 큰 결제에서 막히는 사람 많다 — 외국 카드엔 【한도와 수수료】가 따로 돌거든. 숫자만 알면 안 당한다.\n\n✔️ 둘 다 【200위안 이하는 수수료 0】이다 — 넘는 순간 거래액 전체에 【3%】가 붙는다. 밥값·택시는 폰으로, 큰 쇼핑은 선을 보고 긁어라\n✔️ 한도는 달러 기준이다 — 인민은행이 올려놔서 건당 【5,000달러·연 5만 달러】 라인이다. 여행자 쇼핑엔 사실상 안 걸린다\n✔️ 외국 카드 모드는 개인 간 송금·홍바오 수신이 【안 된다】 — 더치페이는 따로 셈해라\n✔️ 여권 실명인증은 출국 전에 끝내둬라 — 현장 계산대에서 막히면 줄 뒤가 지옥이다\n\n수수료 3%는 '편리함 값'이다 — 아낄 거면 200위안 선에서 끊어 긁는 것도 요령이야.",
+  "sources": "📍출처·소재 (수집 2026-12-31)\nhttps://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html — 베이징시 공식: 위챗페이 200위안 이하 국제카드 수수료 면제 안내\nhttps://www.scmp.com/tech/big-tech/article/3254710/chinas-alipay-and-wechat-pay-ease-way-foreign-travellers-make-payments-worlds-largest-cashless — SCMP: 외국인 건당 5,000달러·연 5만 달러 한도 상향 보도\nhttps://www.travelofchina.com/alipay-wechat-new-5000-limit-for-foreigners-2026/ — 2026 기준 한도·수수료 정리(여행 가이드)\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "중국 결제",
+    "headline": "외국 카드 결제\n*200위안*이 수수료 분기점이다",
+    "body": "이하는 수수료 0, 넘으면 전체에 3% — 건당 5,000달러·연 5만 달러 한도까지 숫자로 정리",
+    "tag": "#결제한도",
+    "photoQuery": "china mobile payment qr code street"
+  }
+}

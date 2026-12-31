@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-20",
+  "time_kst": "08:30",
+  "topic": "스웨덴아포",
+  "text": "'스웨덴 서류도 아포스티유 되나요?' — 됩니다. 스웨덴은 오랜 협약국이에요. 특이한 건 정부 부처가 아니라 【공증인(Notarius Publicus)이 찍는다】는 점입니다.\n\n✔️ 2005년부터 외교부는 아포스티유를 【발급하지 않습니다】 — 전국 공증인에게 권한을 통째로 넘겼어요. 어느 공증인에게 받아도 전 협약국에서 유효합니다\n✔️ 공증인은 21개 【주 행정청(Länsstyrelsen)】이 임명합니다 — 중앙 명부가 따로 없어서, 관할 행정청에서 공증인을 찾는 것부터가 일이에요\n✔️ 수수료도 공증인마다 다릅니다 — 300크로나 선부터 서류 따라 올라가요\n✔️ 반대로 한국 서류를 스웨덴에 낼 땐 — 번역·공증 뒤 한국 외교부 아포 【한 번】이면 됩니다\n\n주재원·유학·법인 서류가 꾸준히 오가는 나라죠 — 어떤 서류인지부터 보내주세요, 경로를 갈라드릴게요.",
+  "sources": "📍출처·소재 (수집 2026-12-31)\nhttps://www.hcch.net/en/states/authorities/details3/?aid=348 — HCCH: 스웨덴 권한당국 = Notarius Publicus\nhttps://www.government.se/government-of-sweden/ministry-for-foreign-affairs/legalisations — 스웨덴 정부: 외교부는 아포 미발급, 공증인 안내\nhttps://www.swedenabroad.se/en/embassies/lithuania-vilnius/faq-to-the-embassy/does-the-embassy-issue-apostille-or-legalisation-on-swedish-documents/ — 스웨덴 대사관 FAQ: 2005년부터 공증인 전담, 주 행정청 임명\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "국가별 아포스티유",
+    "headline": "스웨덴 아포는\n*공증인*이 찍습니다",
+    "body": "2005년부터 외교부 대신 전국 Notarius Publicus가 발급 — 중앙 명부 없이 주 행정청이 임명",
+    "tag": "#스웨덴아포",
+    "photoQuery": "stockholm sweden old town gamla stan"
+  }
+}

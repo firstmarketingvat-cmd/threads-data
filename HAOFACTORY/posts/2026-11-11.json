@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-11",
+  "time_kst": "08:30",
+  "topic": "후광간판",
+  "text": "밤에 글자 뒤로 은은하게 빛이 번지는 간판 — 【후광(할로) 채널 글자】다. 정면이 아니라 '뒤로 쏘는' 조명이라, 승부는 글자가 아니라 【벽】에서 난다.\n\n✔️ 빛은 벽에 반사돼야 후광이 된다 — 밝은 무광 벽이 최고고, 【어두운 벽에선 효과가 죽는다】. 그땐 밝은 백패널을 깔고 그 위에 세운다\n✔️ 벽에서 【띄우는 간격】이 설계값이다 — 보통 4~5cm 선. 바짝 붙이면 빛이 못 퍼지고, 너무 띄우면 번짐이 흐려진다\n✔️ 울퉁불퉁한 벽은 빛이 얼룩진다 — 평평한 배면을 만드는 게 먼저다\n✔️ 낮 얼굴도 챙겨라 — 불 꺼진 낮엔 금속 글자 자체가 간판이라, 마감재 급이 그대로 보인다\n\n간판을 달기 전에 벽부터 보는 이유다 — 후광도 결국, 벽이 켠다.",
+  "sources": "📍출처·소재 (수집 2026-12-31)\nhttps://www.signmedia.ca/channel-letters-common-signage-configurations/2/ — 할로 채널레터 표준 이격 38~51mm, 밝은 무광 벽이 최적\nhttps://signsbase.squarespace.com/blog/how-illuminated-letters-are-installed?format=amp — 어두운 벽에선 후광 효과 소실, 백패널·전면발광 대안\nhttps://signsofthetimes.com/3-tips-for-solving-channel-letter-lighting-issues/amp/ — 요철 벽면엔 백커 패널 권장\n⚠️ 정책·수치 변동 가능·공식 확인",
+  "card": {
+    "kicker": "간판 설계",
+    "headline": "후광 간판은\n*벽이 켠다*",
+    "body": "뒤로 쏘는 빛은 벽에 반사돼야 산다 — 벽 색·질감·이격 4~5cm가 설계값",
+    "tag": "#후광간판",
+    "photoQuery": "halo lit channel letters sign night"
+  }
+}
